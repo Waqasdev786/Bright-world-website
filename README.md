@@ -40,7 +40,7 @@ bright-world/
  🚀 How to Run
 
 1. Clone or download this repository
-2. Open `index.html` in any web browser
+2. Open `eproject(website).html` in any web browser
 3. No installation or server required!
 
 ```bash
